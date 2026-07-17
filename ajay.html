@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Website</title>
+</head>
+<body>
+
+    <h1 align="center">🍽 Welcome to The BORGO Restaurant</h1>
+
+    <!-- Restaurant Image -->
+    <center>
+        <img src="https://c8.alamy.com/comp/W7J1XF/cafes-and-restaurants-exterior-of-the-vinter-cafe-restaurant-and-bar-with-a-man-and-boy-looking-out-from-an-upper-window-W7J1XF.jpg" alt="Restaurant Image" width="600" height="350">
+    </center>
+
+    <!-- About Restaurant -->
+    <h2>About the Restaurant</h2>
+    <p>0
+        Welcome to <b>Food Paradise Restaurant</b>. We serve delicious and
+        freshly prepared food with the best hospitality. Enjoy a comfortable
+        dining experience with your family and friends.
+    </p>
+
+    <!-- Menu Table -->
+    <h2>Restaurant Menu</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Dish Name</th>
+            <th>Category</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Margherita Pizza</td>
+            <td>Italian</td>
+            <td>₹299</td>
+        </tr>
+
+        <tr>
+            <td>Veg Burger</td>
+            <td>Fast Food</td>
+            <td>₹149</td>
+        </tr>
+
+        <tr>
+            <td>Paneer Butter Masala</td>
+            <td>Main Course</td>
+            <td>₹249</td>
+        </tr>
+
+        <tr>
+            <td>Hakka Noodles</td>
+            <td>Chinese</td>
+            <td>₹199</td>
+        </tr>
+
+        <tr>
+            <td>Chocolate Brownie</td>
+            <td>Dessert</td>
+            <td>₹120</td>
+        </tr>
+    </table>
+
+    <!-- Reservation Form -->
+    <h2>Table Reservation</h2>
+
+    <form>
+
+        <label>Customer Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Reservation Date:</label><br>
+        <input type="date" name="date" required><br><br>
+
+        <label>Time:</label><br>
+        <input type="time" name="time" required><br><br>
+
+        <label>Number of Guests:</label><br>
+        <input type="number" name="guests" min="1" required><br><br>
+
+        <label>Seating Preference:</label><br>
+        <input type="radio" name="seat" value="Indoor"> Indoor
+        <input type="radio" name="seat" value="Outdoor"> Outdoor
+        <input type="radio" name="seat" value="Window"> Window Side
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+
+    </form>
+
+</body>
+</html>
